@@ -1,0 +1,7 @@
+{
+  "name": "Chronos Akashic: Heliocentric Soul Explorer",
+  "description": "An esoteric tool for studying Akashic origins through heliocentric astrology, fixed stars, and starseed lineages, including a repository of historical occult figures.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
